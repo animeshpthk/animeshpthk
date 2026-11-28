@@ -8,9 +8,9 @@ Third-year computer science undergraduate working on language-model evaluation a
 
 ## Research
 
-- **Fallacy Benchmarks Measure Scheme Recognition, Not Fallacy Detection** — Navyansh Singh, **Animesh Pathak**, Aarav Singh · [arXiv:2609.18644](https://arxiv.org/abs/2609.18644) · [data release](https://github.com/animeshpthk/scheme-foils)
 - **Hindsight-Guided Rationale Distillation for Rare Disease Diagnosis** — Aarav Singh, **Animesh Pathak**, Navyansh Singh · AACL-IJCNLP 2026 SRW · [arXiv:2610.03176](https://arxiv.org/abs/2610.03176) · [code](https://github.com/joetheguide2/hindsight)
 - **When "Neutral" Means Irrelevant: A Construct-Validity Audit of NormAd-ETI** — Aarav Singh, **Animesh Pathak**, Christian Hoang, Navyansh Singh, Avantika Singh · [arXiv:2611.32614](https://arxiv.org/abs/2611.32614)
+- **Fallacy Benchmarks Measure Scheme Recognition, Not Fallacy Detection** — Navyansh Singh, **Animesh Pathak**, Aarav Singh · [arXiv:2609.18644](https://arxiv.org/abs/2609.18644)
 
 ## Selected projects
 
