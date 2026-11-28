@@ -18,13 +18,13 @@ Third-year computer science undergraduate working on language-model evaluation a
 Sole developer of a 32-screen mobile client (~18K lines) for field officers across four ranks: 54 REST endpoints, rank-gated approve/reject workflows, photo/document uploads, and English/Hindi localization. Android releases ship through GitHub Actions.
 
 **[MediGraph — knowledge-graph diagnostic engine](https://github.com/CBOW-submission/MedApp)** · FastAPI, PrimeKG, MedSpaCy
-Backend for ranking 1,464 rare diseases over a knowledge graph with explicit symptom-coverage scoring. UDBHAV Inter-IIIT finalist.
+Backend for ranking 1,464 rare diseases over a knowledge graph with explicit symptom-coverage scoring. Team project; UDBHAV Inter-IIIT finalist.
 
 **[Clinical AI Agent — rare-disease scanner](https://github.com/cbow-hacksagon/Main)** · LangGraph, FAISS, Next.js, CopilotKit, Supabase
-Clinical agent with retrieval over 340K+ case reports, a human-in-the-loop follow-up flow, and a doctor dashboard. IEEE Hacksagon finalist.
+Clinical agent with retrieval over 340K+ case reports, a human-in-the-loop follow-up flow, and a doctor dashboard. Team project; IEEE Hacksagon finalist.
 
 **[MediPurse — clinic platform with AI diagnosis](https://github.com/abhay1074/Medi-Purse)** · FastAPI, SQLAlchemy, LightGBM, SHAP
-Realist router (MRR@10 0.518 → 0.832 on synthetic cases), FastAPI backend, four-call explanation pipeline with citation validation, evaluation, and security hardening. Team project.
+Realist router (MRR@10 0.518 → 0.832 on synthetic cases), FastAPI backend, four-call explanation refinement with citation validation, evaluation, and security hardening. Team project with Aarav Singh (retrieval and explanation engine) and Abhay Yadav (frontend).
 
 ## Stack
 
