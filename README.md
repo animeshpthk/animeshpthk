@@ -17,8 +17,8 @@ Third-year computer science undergraduate working on language-model evaluation a
 **[MAATI — village data management app](https://github.com/animeshpthk/maati-app)** · Flutter, Dart, Dio/Retrofit, GoRouter, JWT
 Sole developer of a 32-screen mobile client (~18K lines) for field officers across four ranks: 54 REST endpoints, rank-gated approve/reject workflows, photo/document uploads, and English/Hindi localization. Android releases ship through GitHub Actions.
 
-**[Dsyphr — on-device multilingual chat](https://github.com/Dsyphr/App)** · Kotlin, Jetpack Compose, Supabase, IndicTrans2 (ONNX)
-21 Indic languages + English with fully offline translation; signed v1.0.2 closed beta with both INT8 model directions bundled. Supabase Auth/Postgres/RLS/Realtime, Google sign-in, FCM, block/report, read receipts, and search.
+**[Dsyphr — on-device multilingual chat](https://github.com/Dsyphr/App)** · Kotlin, Jetpack Compose, Supabase, IndicTrans2 + IndicXlit (ONNX)
+21 Indic languages + English with fully offline translation and on-device romanized-input transliteration; signed v1.0.11 closed beta with both INT8 model directions and a Wi-Fi-first in-app updater. Supabase Auth/Postgres/RLS/Realtime, Google sign-in, FCM, block/report, read receipts, and search.
 
 **[MediGraph — knowledge-graph diagnostic engine](https://github.com/CBOW-submission/MedApp)** · FastAPI, PrimeKG, MedSpaCy
 Backend for ranking 1,464 rare diseases over a knowledge graph with explicit symptom-coverage scoring. Team project; UDBHAV Inter-IIIT finalist.
@@ -31,7 +31,7 @@ Realist router (MRR@10 0.518 → 0.832 on synthetic cases), FastAPI backend, fou
 
 ## Stack
 
-`Python` `Kotlin` `Dart` `TypeScript` · PyTorch, TRL, Unsloth, PEFT/QLoRA, LightGBM · FastAPI, Django, Next.js, React · Flutter, Jetpack Compose · FAISS, LangGraph, PrimeKG · PostgreSQL, SQLite, Supabase, Firebase
+`Python` `Kotlin` `Dart` `TypeScript` · PyTorch, TRL, Unsloth, PEFT/QLoRA, LightGBM · FastAPI, Django, Next.js, React · Flutter, Jetpack Compose · FAISS, LangGraph, PrimeKG · IndicTrans2/IndicXlit, ONNX Runtime · PostgreSQL, SQLite, Supabase, Firebase
 
 ## Contact
 
